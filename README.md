@@ -20,7 +20,7 @@ Former U.S. Army Military Intelligence Officer with 12 years of military experie
 |---|---|
 | [01 - Phishing Email Investigation](./01-Phishing-Investigation) | Completed |
 | [02 - Tusk Infostealer Investigation](./02-Tusk-Infostealer-Investigation) | Completed |
-| 03 - Splunk Security Log Analysis | Planned |
+| [03 – Splunk Security Log Analysis](./03-Splunk-Security-Log-Analysis) | Completed |
 | 04 - Insider Threat Investigation | Planned |
 | 05 - Network Traffic Analysis | Planned |
 
@@ -39,7 +39,15 @@ Former U.S. Army Military Intelligence Officer with 12 years of military experie
 - Command and Control (C2) Infrastructure Identification
 - Domain and IP Address Investigation
 - IOC Defanging
-  
+- Splunk Enterprise (SIEM)
+- Search Processing Language (SPL)
+- Windows Event Log Analysis
+- Sysmon Log Analysis
+- VPN Log Analysis
+- Anomaly Detection
+- User Behavior Analysis
+- IP Geolocation
+- Risk-Based Analysis
 ## Portfolio Objective
 Demonstrate the practical application of military intelligence experience and cybersecurity knowledge through hands-on investigations, technical analysis, and professional reporting.
 
